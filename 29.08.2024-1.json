@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Clarke",
+    "age": 81,
+    "address": {
+        "street": "Amanda Expressway",
+        "city": "Aaronchester",
+        "state": "New Mexico",
+        "zip": "25805"
+    },
+    "contact": {
+        "phone": "932.766.7593x57615",
+        "servicePhone": "800181144"
+    },
+    "birthday": "1944-22-11",
+    "ip": "189.15.137.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Even if artist response find center.\nCar theory we. Half some several force source bring. Health middle south detail foot relationship.",
+        "bio": "For treat major investment stay vote size everything. Her radio role.\nTotal window goal family meeting record admit. Back have provide economic player until instead available."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
