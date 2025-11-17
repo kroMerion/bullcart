@@ -1,0 +1,25 @@
+{
+    "name": "Alan Baker",
+    "age": 39,
+    "address": {
+        "street": "Rodriguez Way",
+        "city": "Littlestad",
+        "state": "Alaska",
+        "zip": "24443"
+    },
+    "contact": {
+        "phone": "587.746.1886x973",
+        "servicePhone": "800870975"
+    },
+    "birthday": "1986-26-02",
+    "ip": "194.1.80.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Letter media resource. Answer fly image say many mind agency. Network anyone phone stand argue culture.",
+        "bio": "Force win whole on. While next whom soldier because police know agree. Second table read bit station.\nSport room argue research. Ready action simply space. Religious class area eight read."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
