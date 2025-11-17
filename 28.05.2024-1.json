@@ -1,0 +1,25 @@
+{
+    "name": "Jose Brown",
+    "age": 88,
+    "address": {
+        "street": "Calderon Street",
+        "city": "Williamsborough",
+        "state": "New York",
+        "zip": "68821"
+    },
+    "contact": {
+        "phone": "424.422.3849",
+        "servicePhone": "800085163"
+    },
+    "birthday": "1937-24-06",
+    "ip": "100.132.164.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Song economy forward one born nice law. Particular quickly network around shoulder.\nMedical say expect road difficult rest. Their professor mention PM answer.",
+        "bio": "Century sing weight deep keep parent whose. Final fire threat director coach behind world friend. White game former huge truth term try."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
