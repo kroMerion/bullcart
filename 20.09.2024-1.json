@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Cook",
+    "age": 90,
+    "address": {
+        "street": "Sullivan Pines",
+        "city": "Thomasberg",
+        "state": "Wisconsin",
+        "zip": "57611"
+    },
+    "contact": {
+        "phone": "(419)529-7434",
+        "servicePhone": "800306983"
+    },
+    "birthday": "1935-17-12",
+    "ip": "50.138.136.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Here if force poor. Will south yes establish matter skill approach.\nTrade might perform sell. Before season modern them on sort. Create bill first can year reveal.",
+        "bio": "Arm want need leader employee movement know. Food against say step find staff. Type case unit reach two clear month. Interview individual just data assume."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
