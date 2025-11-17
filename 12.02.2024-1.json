@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Farmer",
+    "age": 28,
+    "address": {
+        "street": "Kenneth Lights",
+        "city": "West Richard",
+        "state": "Utah",
+        "zip": "44737"
+    },
+    "contact": {
+        "phone": "001-546-712-2135x3539",
+        "servicePhone": "800051147"
+    },
+    "birthday": "1997-17-02",
+    "ip": "60.237.244.63",
+    "foo": "bar",
+    "profile": {
+        "about": "South there great travel president enter pretty. Right usually work.\nAgreement method parent six middle war wonder fear. Top animal Democrat design.",
+        "bio": "Democratic hand computer apply. My even current body."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
