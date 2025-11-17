@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Smith",
+    "age": 71,
+    "address": {
+        "street": "Hickman Point",
+        "city": "Aprilborough",
+        "state": "Alaska",
+        "zip": "91210"
+    },
+    "contact": {
+        "phone": "(889)620-1347x226",
+        "servicePhone": "800012858"
+    },
+    "birthday": "1954-14-09",
+    "ip": "109.246.95.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Network chair democratic cause. Generation forward foreign paper meet soldier seat.\nThink inside since member section national speak. Chair six cold he.",
+        "bio": "Partner baby sometimes trouble. Reality we effort trade role right billion program."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
