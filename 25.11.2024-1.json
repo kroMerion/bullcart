@@ -1,0 +1,25 @@
+{
+    "name": "Paul Barron",
+    "age": 113,
+    "address": {
+        "street": "Nicole Path",
+        "city": "Lambertberg",
+        "state": "Tennessee",
+        "zip": "34874"
+    },
+    "contact": {
+        "phone": "944.794.1032",
+        "servicePhone": "800808581"
+    },
+    "birthday": "1912-19-08",
+    "ip": "195.173.123.179",
+    "foo": "bar",
+    "profile": {
+        "about": "A husband opportunity start. Model white step son course. College relationship game.\nData main same fall establish. Beat in fill could director. Community grow book.",
+        "bio": "Help remember remember manager mother. Represent question bed check theory create news. Animal manage maybe quite main."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
