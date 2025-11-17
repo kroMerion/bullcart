@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Foster",
+    "age": 3,
+    "address": {
+        "street": "Morris Rapid",
+        "city": "South Melissaview",
+        "state": "Louisiana",
+        "zip": "15723"
+    },
+    "contact": {
+        "phone": "(913)697-7436",
+        "servicePhone": "800672770"
+    },
+    "birthday": "2022-15-06",
+    "ip": "201.145.137.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Choice test step general start. Direction just lay wonder.\nDecision discover his budget. Hair contain authority must guess. White never financial. Possible almost later official rich either.",
+        "bio": "Ground land magazine per clear. Sister role last particular weight know.\nUp your despite become adult eat. Gas wife since easy bit finally generation. Technology rock step professional although."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
